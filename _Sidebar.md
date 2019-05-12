@@ -1,0 +1,4 @@
+- [Home](https://github.com/discentes-imd/IntegraTI-API/wiki/)
+- [Eventos](https://github.com/discentes-imd/IntegraTI-API/wiki/Eventos)
+    - [Modelo Casos de Uso](https://github.com/discentes-imd/IntegraTI-API/wiki/Modelo-Casos-de-Uso-(Eventos))
+    - [Diagrama de Classes](https://github.com/discentes-imd/IntegraTI-API/wiki/Classes-de-Domínio-(Eventos))
